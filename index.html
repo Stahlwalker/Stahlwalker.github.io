@@ -6,19 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Stahlwalker's Picks</title>
+
+    <!-- Speed up connections to the render-blocking third-party origins -->
+    <link rel="preconnect" href="https://maxcdn.bootstrapcdn.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Preload the hero background image (LCP element) so it downloads before the CSS is parsed -->
+    <link rel="preload" as="image" href="assets/images/football4.jpg">
+
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
     <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet" />
     <!-- CSS -->
     <link rel="stylesheet" type="text/css" href="assets/style.css">
     <!-- <link rel="stylesheet" type="text/css" href="assets/bootswatch.css">
    -->
-    <!-- Annimate CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
 
     <!-- Google Font Megrim -->
-    <link href="https://fonts.googleapis.com/css?family=Megrim" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Megrim&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css?family=Gloria+Hallelujah" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Gloria+Hallelujah&display=swap" rel="stylesheet">
 
 </head>
 
@@ -246,12 +253,13 @@
 
 
     <!-- <script src="https://cdn.auth0.com/js/lock/11.2/lock.min.js"></script> -->
-    <script src="https://www.gstatic.com/firebasejs/4.9.1/firebase.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="assets/app.js"></script>
-
-    </script>
+    <!-- Load only the Firebase modules the page uses instead of the full bundle -->
+    <script defer src="https://www.gstatic.com/firebasejs/4.9.1/firebase-app.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/4.9.1/firebase-auth.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/4.9.1/firebase-database.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script defer src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script defer type="text/javascript" src="assets/app.js"></script>
 
 </body>
 

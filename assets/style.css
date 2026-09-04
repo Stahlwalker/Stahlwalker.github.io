@@ -201,9 +201,6 @@ span.psw {
 /* jumbotron */
 
 .jumbotron {
-    animation-duration: 1s;
-    animation-fill-mode: both;
-    animation-name: zoomInDown;
     /* background-color: #2fa5db9d; */
     color: white;
     margin-top: -21px;
